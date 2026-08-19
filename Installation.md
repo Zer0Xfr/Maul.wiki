@@ -9,7 +9,7 @@
 ## Install with pipx (recommended)
 
 ```bash
-pipx install git+https://github.com/youruser/maul.git
+pipx install git+https://github.com/Zer0Xfr/maul.git
 maul --help
 ```
 
@@ -20,14 +20,14 @@ pipx isolates the environment and puts `maul` on your PATH automatically.
 ```bash
 python3 -m venv ~/.venvs/maul
 source ~/.venvs/maul/bin/activate
-pip install git+https://github.com/youruser/maul.git
+pip install git+https://github.com/Zer0Xfr/maul.git
 maul --help
 ```
 
 ## Install from git clone (development)
 
 ```bash
-git clone https://github.com/youruser/maul.git
+git clone https://github.com/Zer0Xfr/maul.git
 cd maul
 pip install -e .
 maul --help
@@ -76,5 +76,5 @@ The system Python on Kali often has conflicting impacket packages (NetExec, Crac
 
 ```bash
 sudo apt install pipx
-pipx install git+https://github.com/youruser/maul.git
+pipx install git+https://github.com/Zer0Xfr/maul.git
 ```
